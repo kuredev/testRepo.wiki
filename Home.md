@@ -7,4 +7,8 @@ test
 	- kkk
 
 
+```
+cp -r kkk
+```
+
 
